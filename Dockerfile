@@ -37,4 +37,4 @@ RUN apt-get -y update \
  && apt-get install --install-recommends --allow-downgrades -y winehq-stable \
  && hash -r
 
-ENTRYPOINT [ "/bin/bash" ]
+CMD [ "/bin/bash" ]
