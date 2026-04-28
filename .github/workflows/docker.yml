@@ -33,5 +33,4 @@ jobs:
         with:
           push: ${{ github.actor != 'nektos/act' }}
           tags: |
-            ghcr.io/pret/dsbuild:latest
-            ghcr.io/pret/dsbuild:${{ steps.short-sha.outputs.short-sha }}-${{ github.run_number }}
+            ghcr.io/pret/dsbuild:latest,ghcr.io/pret/dsbuild:${{ steps.short-sha.outputs.short-sha }}-${{ github.run_number }}
